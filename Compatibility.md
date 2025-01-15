@@ -25,10 +25,19 @@ The tool has been tested working (partially or fully) with the following SCSI ho
 
 The tool has been tested with the following ASPI drivers:
 
-* Microsoft ASPI on Windows 98/Me
-* Adaptec ASPI8DOS.SYS (version 4 working well; known issues with version 5)
-* I-O DATA ASPICDV.SYS (version 1.29; has several issues)
-* LSI Logic SDMS ASPI8XX.SYS (version 4.11; has minor issues)
-* Tekram ASPIUWF.SYS (version 3.21; has some issues)
-* Dawicontrol DC2964.SYS (version 5.11; has some issues)
-* Western Digital WD296.EXE (version 1.17 working well)
+* Microsoft ASPI
+  * Windows 98 SE: working well
+  * Windows Me: working well
+* Adaptec `ASPI8DOS.SYS`
+  * Version 4: working well
+  * Version 5: not working
+* I-O DATA `ASPICDV.SYS`
+  * Version 1.29: major issues, not working properly
+* LSI Logic SDMS `ASPI8XX.SYS`
+  * Version 4.11: minor issues
+* Tekram `ASPIUWF.SYS`
+  * Version 3.21: some features not working
+* Dawicontrol `DC2964.SYS`
+  * Version 5.11: some features not working
+* Western Digital `WD296.EXE`
+  * Version 1.17: working well
